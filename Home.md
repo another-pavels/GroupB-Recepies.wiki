@@ -13,5 +13,5 @@ Programma, kas ģenerē recepti pēc nejaušības principa, pamatojoties uz liet
 Šeit ir saites uz svarīgiem dokumentiem un resursiem, kas jums var noderēt, strādājot ar šo projektu:
 
 - [README](../blob/main/readme.md): Galvenais README fails, kas sniedz visaptverošu aprakstu par projekta repozitoriju un tā mērķiem.
-- [DB shēma](https://github.com/another-pavels/GroupB-Recepies/files/11657509/Recipe.Generator.DB.pdf): DB datustruktūru shematisks attēlojums
+- [DB shēma](https://github.com/another-pavels/GroupB-Recepies/blob/main/docs//RecipeGeneratorDB.pdf): DB datustruktūru shematisks attēlojums
 - [Projekta vadlīnijas](https://github.com/another-pavels/GroupB-Recepies/blob/main/docs/Project.Guidelines.pdf): Fita.lv darba uzdevuma apraksts
