@@ -1,4 +1,4 @@
-"Recepšu ģenerēšanas portāla Darba pabeigšanas definīcija" (Definition of Done) var ietvert šādus kritērijus:
+Recepšu ģenerēšanas portāla Darba pabeigšanas definīcija" (Definition of Done) var ietvert šādus kritērijus:
 
 1. Visas galvenās funkcionalitātes izstrāde: Visas portālam plānotās galvenās funkcijas ir izstrādātas un implementētas.
 2. Dizains un izmantojamība: Portāla dizains ir izstrādāts un pielāgots, nodrošinot labu izmantojamību un lietotāja pieredzi.
