@@ -1,4 +1,5 @@
 Recepšu ģenerēšanas portālam varētu būt šādas akceptēšanas kritēriju piemēri:
+
 1. Receptes meklēšana:
    - Portālam jānodrošina iespēja meklēt receptes pēc nosaukuma, sastāvdaļām vai ēdiena veida.
    - Meklēšanas rezultātiem jābūt atbilstošiem un precīziem.
@@ -32,3 +33,4 @@ Recepšu ģenerēšanas portālam varētu būt šādas akceptēšanas kritēriju
 
 10. Portāla atbilstība pārlūkprogrammām un ierīcēm:
    - Portālam jābūt atbilstošai izskatam un funkcionālumam gan datorā, gan mobilajās ierīcēs, un tas jāpielāgo populārām pārlūkprogrammām.
+
