@@ -29,8 +29,8 @@ Recepšu ģenerēšanas portālam varētu būt šādas akceptēšanas kritēriju
    - Lietotājam jāvar sagatavot pirkumu sarakstu, pamatojoties uz izvēlētajām receptēm un to sastāvdaļām.
 
 9. Receptes kopīgošana:
-   - Lietotājam jāvar kopīgot interesējošās receptes ar citiem lietotājiem, izmantojot sociālo mediju vai e-pasta integrāciju.
+   - Lietotājam jāvar kopīgot interesējošās receptes ar citiem lietotājiem
+, izmantojot sociālo mediju vai e-pasta integrāciju.
 
 10. Portāla atbilstība pārlūkprogrammām un ierīcēm:
    - Portālam jābūt atbilstošai izskatam un funkcionālumam gan datorā, gan mobilajās ierīcēs, un tas jāpielāgo populārām pārlūkprogrammām.
-
