@@ -19,7 +19,7 @@ Recepšu ģenerēšanas portālam varētu būt šādas akceptēšanas kritēriju
    - Lietotājam jābūt iespējai novērtēt un atstāt atsauksmes par konkrētajām receptēm.
    - Atsauksmēm jābūt viegli iespējai atstāt un skatīt citiem lietotājiem.
 
-6. Iecienīto receptu saglabāšana:
+6. Iecienīto recepšu saglabāšana:
    - Lietotājam jāvar saglabāt iecienītās receptes savā personīgajā profilā, lai tos varētu viegli atrast un atgriezties pie tiem vēlāk.
 
 7. Atbilstība uztura ierobežojumiem:
