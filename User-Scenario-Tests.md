@@ -1,4 +1,4 @@
-**Recipe Search:**
+# Recipe Search:
 
 **Test Case 1: Search by recipe name**
 - User enters a recipe name and clicks the search button.
