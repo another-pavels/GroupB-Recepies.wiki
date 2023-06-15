@@ -12,7 +12,7 @@
 - User selects a meal type from the dropdown menu and clicks the search button.
 - Verify that the search results display recipes suitable for the selected meal type.
 
-**Recipe Filtering:**
+# Recipe Filtering:
 
 **Test Case 4: Filter by meal type**
 - User selects a meal type from the filter options.
@@ -26,7 +26,7 @@
 - User selects a difficulty level from the filter options.
 - Verify that the displayed recipes match the selected difficulty level.
 
-**Recipe Viewing:**
+# Recipe Viewing:
 
 **Test Case 7: View recipe details**
 - User clicks on a recipe from the search or filter results.
@@ -36,13 +36,13 @@
 - User reads a recipe details page.
 - Verify that the recipe content is presented in a readable and understandable manner.
 
-**Preparation Time and Difficulty Level:**
+# Preparation Time and Difficulty Level:
 
 **Test Case 9: Check preparation time and difficulty level**
 - User views a recipe details page.
 - Verify that the preparation time and difficulty level are clearly stated for each recipe.
 
-**Recipe Rating and Reviews:**
+# Recipe Rating and Reviews:
 
 **Test Case 10: Rate a recipe and leave a review**
 - User rates a recipe and writes a review.
@@ -52,7 +52,7 @@
 - User navigates to a recipe details page.
 - Verify that the recipe's average rating and user reviews are displayed.
 
-**Favorite Recipe Saving:**
+# Favorite Recipe Saving:
 
 **Test Case 12: Save a recipe as a favorite**
 - User clicks on the "Save as Favorite" button for a recipe.
@@ -62,25 +62,25 @@
 - User navigates to their personal profile.
 - Verify that the saved favorite recipes are easily accessible.
 
-**Dietary Restrictions:**
+# Dietary Restrictions:
 
 **Test Case 14: Adjust recipes to dietary restrictions**
 - User selects a dietary restriction (e.g., vegetarian, gluten-free) in the preferences/settings.
 - Verify that the displayed recipes are adjusted to comply with the selected dietary restriction.
 
-**Shopping List Preparation:**
+# Shopping List Preparation:
 
 **Test Case 15: Prepare a shopping list**
 - User selects desired recipes and clicks on the "Prepare Shopping List" button.
 - Verify that a shopping list is generated based on the selected recipes and their ingredients.
 
-**Recipe Sharing:**
+# Recipe Sharing:
 
 **Test Case 16: Share a recipe via social media or email integration**
 - User clicks on the social media/email sharing option for a recipe.
 - Verify that the selected recipe is successfully shared through the chosen integration.
 
-**Cross-Browser and Device Compatibility:**
+# Cross-Browser and Device Compatibility:
 
 **Test Case 17: Access the application on different browsers**
 - User opens the application on popular browsers (e.g., Chrome, Firefox, Safari).
