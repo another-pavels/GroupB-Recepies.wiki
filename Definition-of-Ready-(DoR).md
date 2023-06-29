@@ -1,4 +1,4 @@
-Recepšu ģenerēšanas portāla Darba gatavības definīcija" (Definition of Ready) var ietvert šādus kritērijus:
+Recepšu ģenerēšanas portāla Darba gatavības definīcija (_Definition of Ready_) var ietvert šādus kritērijus:
 
 1. Izstrādes prasību skaidrība: Projekta izstrādes prasības ir definētas un skaidri saprotamas, sniedzot detalizētu informāciju par portāla funkcionalitāti un mērķiem.
 
